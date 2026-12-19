@@ -1,0 +1,6 @@
+@parrainage_HostAddress = http://localhost:5251
+
+GET {{parrainage_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

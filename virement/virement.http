@@ -1,0 +1,6 @@
+@virement_HostAddress = http://localhost:5133
+
+GET {{virement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

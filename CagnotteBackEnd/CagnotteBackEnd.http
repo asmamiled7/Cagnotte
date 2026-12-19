@@ -1,0 +1,6 @@
+@CagnotteBackEnd_HostAddress = http://localhost:5139
+
+GET {{CagnotteBackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

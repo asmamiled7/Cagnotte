@@ -1,0 +1,6 @@
+@priorite_HostAddress = http://localhost:5273
+
+GET {{priorite_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
